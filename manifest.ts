@@ -7,7 +7,7 @@ export const academyManifest: PluginManifest = {
   manifestVersion: "1.0.0",
   key: "academy",
   name: "Academy",
-  version: "1.0.0",
+  version: "1.1.2",
   description: "Cursos com aulas sequenciais, requisitos configuráveis e progresso do aluno.",
   compatibility: { coreVersion: ">=2.0.0 <3.0.0" },
   // Opcional: a etapa de doação da aula e a chamada na página de curso reusam DonationWidget/
